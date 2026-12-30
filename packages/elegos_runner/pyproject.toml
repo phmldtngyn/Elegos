@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "elegos-runner"
+version = "1.0.1"
+description = "Production 4h Paper/Live Trading Orchestrator for Project elegos (Lathesis v1.0 + Althea v1.0.1 + Ananke v1.0)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24.0",
+    "pandas>=2.1.0",
+    "lathesis>=1.0.0",
+    "althea>=1.0.2",
+    "ananke>=1.0.0",
+]
+
+[project.scripts]
+elegos-runner = "elegos_runner.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

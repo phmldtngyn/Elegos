@@ -1,0 +1,100 @@
+{
+  "system": "ELEGOS",
+  "version": {
+    "lathesis": "1.0.0",
+    "althea": "1.0.2",
+    "ananke": "1.0.0",
+    "elegos_runner": "1.0.1"
+  },
+  "canonical_config": {
+    "bar_timeframe": "4h",
+    "k_exit": 6.0,
+    "target_vol": 0.55,
+    "w_min": 0.35,
+    "w_max": 1.0,
+    "use_cusum_veto": false,
+    "ananke_q_thresh": 0.5,
+    "ananke_q_ceil": 0.65,
+    "ananke_r_min": 0.5,
+    "fee_bps_round_trip": 10,
+    "recommended_leverage_band": "1.5x-2.0x"
+  },
+  "benchmarks_1x_unlevered": {
+    "3coin_6y_2021_2026_prefunding": {
+      "assets": [
+        "BTCUSDT",
+        "ETHUSDT",
+        "SOLUSDT"
+      ],
+      "net_return_pct": 174.17,
+      "cagr_pct": 18.69,
+      "ann_vol_pct": 21.22,
+      "sharpe": 0.81,
+      "max_dd_pct": 21.67,
+      "calmar": 0.86,
+      "trades": 256,
+      "annual_returns_pct": {
+        "2021": 13.1,
+        "2022": 15.6,
+        "2023": 30.2,
+        "2024": 2.8,
+        "2025": 13.4,
+        "2026": 38.2
+      },
+      "buy_and_hold_ew": {
+        "net_return_pct": 182.0,
+        "cagr_pct": 19.2,
+        "ann_vol_pct": 71.6,
+        "max_dd_pct": 87.1,
+        "calmar": 0.22
+      }
+    },
+    "3coin_6y_2021_2026_real_8h_funding": {
+      "funding_events_audited": 19515,
+      "long_funding_drag_pct": -15.33,
+      "short_funding_drag_pct": -0.16,
+      "net_funding_drag_pct": -15.49,
+      "cagr_pct": 15.6,
+      "sharpe": 0.68,
+      "max_dd_pct": 22.7,
+      "calmar": 0.69,
+      "full_kelly": 3.74,
+      "half_kelly": 1.87
+    },
+    "8coin_2y_2025_2026_prefunding": {
+      "assets": [
+        "BTCUSDT",
+        "ETHUSDT",
+        "SOLUSDT",
+        "BNBUSDT",
+        "XRPUSDT",
+        "AVAXUSDT",
+        "DOGEUSDT",
+        "LINKUSDT"
+      ],
+      "net_return_pct": 50.48,
+      "cagr_pct": 24.22,
+      "ann_vol_pct": 19.47,
+      "sharpe": 1.11,
+      "max_dd_pct": 16.89,
+      "calmar": 1.43,
+      "trades": 211,
+      "buy_and_hold_ew": {
+        "net_return_pct": -70.1,
+        "sharpe": -1.03,
+        "max_dd_pct": 75.5
+      }
+    }
+  },
+  "ananke_r1_stress_tests": {
+    "2022_terra_3ac_ftx_max_dd_baseline_pct": 21.4,
+    "2022_terra_3ac_ftx_max_dd_ananke_r1_pct": 13.7,
+    "2022_relative_dd_reduction_pct": -36.0,
+    "bootstrap_1000x_7d_p_dd_less_base_8coin_pct": 100.0,
+    "bootstrap_1000x_7d_p_dd_less_base_6y_pct": 98.7,
+    "plateau_cells_beating_base_8coin": "30/30",
+    "plateau_cells_beating_base_6y": "25/30"
+  },
+  "checkpoint_parity_max_abs_error": 0.0,
+  "unit_tests_passed": 36
+}

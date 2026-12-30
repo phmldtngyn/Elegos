@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ananke"
+version = "1.0.0"
+description = "Ananke — Portfolio Risk-Budget Allocator & R1 Systemic Phase-Brake Engine for Project elegos"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24.0",
+    "pandas>=2.1.0",
+]
+
+[project.scripts]
+ananke = "ananke.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
